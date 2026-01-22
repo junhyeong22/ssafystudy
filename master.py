@@ -8,7 +8,7 @@ import google.generativeai as genai
 try:
     API_KEY = st.secrets["GEMINI_API_KEY"]
     genai.configure(api_key=API_KEY)
-    model = genai.GenerativeModel('gemini-1.5-pro')
+    model = genai.GenerativeModel('models/gemini-2.5-flash')
 except KeyError:
     st.error("보안 경고: 'GEMINI_API_KEY'가 secrets.toml에 설정되지 않았습니다.")
     st.stop()
